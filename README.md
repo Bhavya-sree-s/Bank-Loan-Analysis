@@ -84,7 +84,7 @@ python "Bank Loan Project.py"
 
 5. Open Bank Loan Analysis.pbix in Power BI for interactive dashboards
 
-##👩‍💻 About Me
+## 👩‍💻 About Me
 
 Hi, I’m Bhavya Sree, an aspiring Data Analyst passionate about turning raw data into actionable insights.
 
