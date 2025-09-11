@@ -86,11 +86,11 @@ python "Bank Loan Project.py"
 
 ---
 
-## 👩‍💻 About Me
+👩‍💻 About Me
 
 Hi, I’m Bhavya Sree, an aspiring Data Analyst passionate about turning raw data into actionable insights.
 
-🔹 Skilled in Python, SQL, Power BI, and Excel
+🔹 Skilled in Python, SQL, Power BI, Excel, Tableau
 
 🔹 Looking for opportunities to solve real-world business problems with data
 
