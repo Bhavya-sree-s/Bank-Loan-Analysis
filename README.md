@@ -29,7 +29,8 @@ This project analyzes a **Bank Loan Dataset** using Python, SQL, and Power BI to
 ### Purpose-wise Loan Applications
 ![Dashboard 3](images/dashboard3.jpg)
 
-## 📂 Project Structure
+📂 **Project Structure**
+
 Bank-Loan-Analysis/
 ├─ Bank Loan Analysis Project.ipynb # Jupyter Notebook
 ├─ Bank Loan Project.py # Python script
@@ -40,7 +41,6 @@ Bank-Loan-Analysis/
 ├─ Bank Loan Analysis PowerBI.pptx # Dashboard presentation
 ├─ README.md # Project documentation
 ├─ requirements.txt # Python dependencies
-
 
 ---
 
