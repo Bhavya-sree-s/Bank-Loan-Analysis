@@ -83,6 +83,7 @@ git clone https://github.com/Bhavya-sree-s/Bank-Loan-Analysis.git
 python "Bank Loan Project.py"
 
 5. Open Bank Loan Analysis.pbix in Power BI for interactive dashboards
+---
 
 ## 👩‍💻 About Me
 
