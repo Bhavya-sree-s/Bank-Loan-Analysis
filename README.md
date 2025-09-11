@@ -29,20 +29,17 @@ This project analyzes a **Bank Loan Dataset** using Python, SQL, and Power BI to
 ### Purpose-wise Loan Applications
 ![Dashboard 3](images/dashboard3.jpg)
 
-📂 **Project Structure**
+## 📂 Project Structure  
+📁 Bank-Loan-Analysis  
+┣ 📜 Bank Loan analysis.py → Python script  
+┣ 📓 Bank Loan analysis.ipynb → Jupyter notebook  
+┣ 📜 BANK LOAN SQL Queries.pdf → SQL queries used  
+┣ 📊 Bank Loan Analysis.pbix → Power BI dashboard  
+┣ 📑 Bank Loan Analysis PowerBI Report.pdf → Dashboard report (PDF)  
+┣ 📑 Bank Loan Analysis PowerBI.pptx → Dashboard presentation (PPT)  
+┣ 📊 Bank Loan Analysis Dataset.xlsx → Dataset  
+┣ 📘 README.md → Project documentation  
 
-Bank-Loan-Analysis/
-├─ Bank Loan Analysis Project.ipynb # Jupyter Notebook
-├─ Bank Loan Project.py # Python script
-├─ BANK LOAN SQL Queries.pdf # SQL queries used
-├─ Bank Loan Analysis Dataset.csv # Dataset
-├─ Bank Loan Analysis.pbix # Power BI dashboard
-├─ Bank Loan Analysis PowerBI Report.pdf # Dashboard report
-├─ Bank Loan Analysis PowerBI.pptx # Dashboard presentation
-├─ README.md # Project documentation
-├─ requirements.txt # Python dependencies
-
----
 
 ## 🔑 Key Insights
 - Loan applications peak in **Q4 (Nov–Dec)**  
@@ -92,12 +89,8 @@ python "Bank Loan Project.py"
 
 👩‍💻 About Me
 
-> Hi, I’m Bhavya Sree, an aspiring Data Analyst passionate about turning raw data into actionable insights.
-
-> Skilled in Python, SQL, Power BI, Excel, Tableau
-
-> Looking for opportunities to solve real-world business problems with data
-
-> Connect with me on LinkedIn
-
+Hi, I’m Bhavya Sree, an aspiring Data Analyst passionate about turning raw data into actionable insights.
+🔹 Skilled in Python, SQL, Power BI, and Excel
+🔹 Looking for opportunities to solve real-world business problems with data
+🔹 Connect with me on LinkedIn
 ✨ If you like this project, don’t forget to ⭐ star the repo!
