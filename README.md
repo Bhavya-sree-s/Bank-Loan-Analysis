@@ -13,20 +13,20 @@ This project analyzes a **Bank Loan Dataset** using Python, SQL, and Power BI to
 - **Python (Pandas, Matplotlib, Seaborn):** Data cleaning & analysis  
 - **SQL:** Business queries & KPIs  
 - **Power BI:** Interactive dashboards & visualizations  
-- **Excel:** Dataset handling  
+
 
 ---
 ## 📊 Dashboards & Visuals
 
 ## 📸 Sample Dashboards
 
-### Loan Applications by Month
+### Bank Loan Report | Summary
 ![Dashboard 1](images/dashboard1.jpg)
 
-### Loan Status Distribution
+### Bank Loan Report | Overview
 ![Dashboard 2](images/dashboard2.jpg)
 
-### Purpose-wise Loan Applications
+### Bank Loan Report | Details
 ![Dashboard 3](images/dashboard3.jpg)
 
 ## 📂 Project Structure  
@@ -66,7 +66,6 @@ This project analyzes a **Bank Loan Dataset** using Python, SQL, and Power BI to
 5. **Purpose-wise Analysis**  
    📌 Loan applications by purpose (credit card, debt consolidation, etc.)  
 
-> _You can add screenshots or GIFs here for better visual impact!_
 
 ---
 
@@ -74,7 +73,6 @@ This project analyzes a **Bank Loan Dataset** using Python, SQL, and Power BI to
 1. Clone this repository:
 ```bash
 git clone https://github.com/Bhavya-sree-s/Bank-Loan-Analysis.git
-
 
 2. Open the dataset: Bank Loan Analysis Dataset.csv
 
@@ -84,13 +82,16 @@ git clone https://github.com/Bhavya-sree-s/Bank-Loan-Analysis.git
 
 python "Bank Loan Project.py"
 
-
 5. Open Bank Loan Analysis.pbix in Power BI for interactive dashboards
 
-👩‍💻 About Me
+##👩‍💻 About Me
 
 Hi, I’m Bhavya Sree, an aspiring Data Analyst passionate about turning raw data into actionable insights.
+
 🔹 Skilled in Python, SQL, Power BI, and Excel
+
 🔹 Looking for opportunities to solve real-world business problems with data
+
 🔹 Connect with me on LinkedIn
+
 ✨ If you like this project, don’t forget to ⭐ star the repo!
