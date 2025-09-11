@@ -16,6 +16,18 @@ This project analyzes a **Bank Loan Dataset** using Python, SQL, and Power BI to
 - **Excel:** Dataset handling  
 
 ---
+## 📊 Dashboards & Visuals
+
+## 📸 Sample Dashboards
+
+### Loan Applications by Month
+![Dashboard 1](images/dashboard1.jpg)
+
+### Loan Status Distribution
+![Dashboard 2](images/dashboard2.jpg)
+
+### Purpose-wise Loan Applications
+![Dashboard 3](images/dashboard3.jpg)
 
 ## 📂 Project Structure
 Bank-Loan-Analysis/
